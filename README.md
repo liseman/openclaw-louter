@@ -2,7 +2,7 @@
 
 **Opt-in, public, self-reported statistics. Not verified reductions in cloud bills.**
 
-Updated: 2026-12-11T15:26:23+00:00
+Updated: 2026-12-11T16:28:06+00:00
 
 | Metric | Total |
 |---|---:|
