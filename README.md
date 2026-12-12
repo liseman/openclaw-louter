@@ -2,7 +2,7 @@
 
 **Opt-in, public, self-reported statistics. Not verified reductions in cloud bills.**
 
-Updated: 2026-12-12T08:29:13+00:00
+Updated: 2026-12-12T09:25:34+00:00
 
 | Metric | Total |
 |---|---:|
@@ -11,7 +11,7 @@ Updated: 2026-12-12T08:29:13+00:00
 | Locally completed direct turns | 26 |
 | Estimated input tokens avoided | 390,000 |
 | Estimated output tokens avoided | 3,900 |
-| Main-agent handoffs | 233 |
+| Main-agent handoffs | 235 |
 | Cloud calls attempted / completed | 34 / 17 |
 | Ask Around runs | 7 |
 | Local answers after cloud failures | 0 |
